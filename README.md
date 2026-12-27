@@ -14,11 +14,11 @@ ICT student at Metropolia UAS in Finland, into **backend** and **data**.
 
 **Web**
 
-![Node.js, React, HTML, CSS](https://skillicons.dev/icons?i=nodejs,react,html,css)
+![Node.js, Express, React, HTML, CSS](https://skillicons.dev/icons?i=nodejs,express,react,html,css)
 
 **Database**
 
-<img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" height="48">
+<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" height="48"> <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" height="48">
 
 **Tools**
 
