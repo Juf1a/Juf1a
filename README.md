@@ -16,6 +16,10 @@ ICT student at Metropolia UAS in Finland, into **backend** and **data**.
 
 ![Node.js, React, HTML, CSS](https://skillicons.dev/icons?i=nodejs,react,html,css)
 
+**Database**
+
+<img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" height="48">
+
 **Tools**
 
 ![Git, GitHub, Figma](https://skillicons.dev/icons?i=git,github,figma)
